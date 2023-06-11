@@ -13,6 +13,6 @@ ef main():
 
 def convert(time):
     hour, minutes = time.split(":")
-    return (round(int(hour)+float(int(minutes)/60),2))
+    return (round(int(hour)+float(int(minutes)/60),1))
 
 main()
