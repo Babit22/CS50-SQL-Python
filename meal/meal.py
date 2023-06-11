@@ -10,6 +10,6 @@ def main():
 
 def convert(time):
     hour, minutes = time.split(":")
-    print (round(int(hour)+float(int(minutes)/60),1))
+    print (round(int(hour)+float(int(minutes)/60),2))
 
 main()
