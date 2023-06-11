@@ -10,6 +10,7 @@ def main():
 
 def convert(time):
     hour, minutes = time.split(":")
-    print (round(int(hour)+float(int(minutes)/60),2))
+    return (round(int(hour)+float(int(minutes)/60),2))
 
-main()
+if __name__ == "__main__":
+    main()
