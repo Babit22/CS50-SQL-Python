@@ -1,4 +1,4 @@
-ef main():
+def main():
     meal_time = input("whats time?").strip()
     x = float(convert(meal_time))
     if 7 <= x <= 8:
@@ -7,9 +7,6 @@ ef main():
         print("lunch time")
     elif 18 <= x <= 19:
         print("dinner time")
-
-
-
 
 def convert(time):
     hour, minutes = time.split(":")
