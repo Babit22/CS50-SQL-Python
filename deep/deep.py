@@ -1,5 +1,10 @@
 #ask input
-answer = input("What is the answer to the greatest question of Life, the Universe and Everything ?").lower().strip()
+answer = input("What is the answer to the greatest question of Life, the Universe and Everything ?").strip()
+
+if answer.strip() == "42"
+    print("yes")
+elif answer.lower().strip() == "forty two"
+    print("yes")
 
 match answer:
     case "42"| "forty two"| "forty-two":
