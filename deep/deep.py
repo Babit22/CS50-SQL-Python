@@ -5,9 +5,7 @@ if answer.strip() == "42"
     print("yes")
 elif answer.lower().strip() == "forty two"
     print("yes")
-
-match answer:
-    case "42"| "forty two"| "forty-two":
-        print("Yes")
-    case _:
-        print("No")
+elif answer.lower().strip() == "forty-two"
+    print("yes")
+else:
+    print("No")
