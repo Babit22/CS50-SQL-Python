@@ -1,4 +1,4 @@
-answer = input("hello?")
+answer = input("What is the answer to the greatest question of Life, the Universe and Everything ?")
 
 #"What is the answer to the greatest question of Life, the Universe and Everything ?")
 
