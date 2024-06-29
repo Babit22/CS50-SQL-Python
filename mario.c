@@ -7,11 +7,11 @@ int main(void)
 {
     for(int i=0; int<3, i++ )
     {
-        brick()
+        brick();
     }
 }
 
 void main(int n)
 {
-    printf("#\n")
+    printf("#\n");
 }
