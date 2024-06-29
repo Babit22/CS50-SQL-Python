@@ -8,3 +8,4 @@ string answer=("what's your name? ");
 printf("hello,%s\n", answer);
 
 }
+
