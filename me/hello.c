@@ -3,9 +3,9 @@
 
 int main(void)
 {
-string answer=("what's your name? ");
+string answer=get_string("what's your name? ");
 
-printf("hello,%s\n", answer);
+printf("hello, %s\n", answer);
 
 }
 
