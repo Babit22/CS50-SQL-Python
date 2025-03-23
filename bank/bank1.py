@@ -1,7 +1,11 @@
 greeting = input ("Customer says? ").lower().strip()
 
 if greeting == "Hello":
-    print("$100")
+    print("$0")
 
-elif greeting.
+elif greeting[:1] == "h":
+    print ("$20")
+
+else: print ("$100")
+
 
