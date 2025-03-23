@@ -2,10 +2,12 @@ def main ():
     meal_time = input()
     x = int(convert(meal_time))
     if 7<=x and 8>=x:
-        "breakfast"
+        print("breakfast")
 
 def convert(time):
     first, last = time.split(":")
-    return float(int(first) + round(float(last/60,),2))
+    return round(int(first) + float(int(last)/60,),2)
 
-main()
+
+if __name__ == "__main__":
+    main()
