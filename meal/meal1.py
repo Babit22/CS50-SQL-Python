@@ -1,5 +1,5 @@
-def main ():
-    meal_time = input()
+def main():
+    meal_time = input("what time?")
     x = int(convert(meal_time))
     if 7<=x and 8>=x:
         print("breakfast")
@@ -9,5 +9,4 @@ def convert(time):
     return (round(int(first) + float(int(last)/60,),2))
 
 
-if __name__ == "__main__":
-    main()
+main()
