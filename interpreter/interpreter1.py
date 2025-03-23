@@ -1,6 +1,8 @@
-expression = int(input("expression?" ))
+expression = input("expression?" )
 
 first, middle, last = expression.split()
 
-print(first)
+if middle == "+":
+    print(round(float(float(first) + float(last)),1))
+
 
