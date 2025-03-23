@@ -1,11 +1,11 @@
 def main ():
-    
+
 
 
 
 def convert(time):
     first, last = time.split(":")
-    return y = int(first.(last/60))
+    return y = float(int(first) + round(float(last/60,),2)
 
 
 
