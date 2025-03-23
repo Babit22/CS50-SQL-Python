@@ -1,6 +1,6 @@
 x = input("what's the great answer? ")
 
-if x.strip() == "42" or "forty two" or "forty-two":
+if x.strip() == "42":
     print("yes")
 
 elif x.strip().lower()== "forty two":
