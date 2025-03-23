@@ -1,4 +1,4 @@
-expression = input("expression?" )
+expression = int(input("expression?" ))
 
 first, middle, last = expression.split()
 
