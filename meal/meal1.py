@@ -5,8 +5,8 @@ def main ():
         print("breakfast")
 
 def convert(time):
-    first, last = time.split(":")
-    return round(int(first) + float(int(last)/60,),2)
+    first , last = time.split(":")
+    return (round(int(first) + float(int(last)/60,),2))
 
 
 if __name__ == "__main__":
