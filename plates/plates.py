@@ -10,7 +10,8 @@ def is_valid(s):
     Num = list(range(0,9))
     if int(str(s)[0:2]) in Num:
         return True
-    if 
+    if len(s) in list(range(2,6)):
+        return True
     else: False
 
 
