@@ -10,7 +10,7 @@ def is_valid(s):
     Num = [0,1,2,3]
     if int(s) == 7:
         return True
-    if s[0:2] == 012:
+    if s[0:2] == 12:
         return True
     else: False
 
