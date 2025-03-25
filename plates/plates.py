@@ -7,7 +7,10 @@ def main():
 
 
 def is_valid(s):
-    if int(s) == 1:
+    Num = [0,1,2,3]
+    if int(s) == 7:
+        return True
+    if s[0:2] == 012:
         return True
     else: False
 
