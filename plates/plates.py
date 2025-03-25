@@ -7,9 +7,10 @@ def main():
 
 
 def is_valid(s):
-    Num = [0,1,2,3]
+    Num = list(range(0,9))
     if int(str(s)[0:2]) in Num:
         return True
+    if 
     else: False
 
 
