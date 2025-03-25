@@ -8,7 +8,7 @@ def main():
 
 def is_valid(s):
     Num = [0,1,2,3]
-    if str(s)[0:2] in Num:
+    if int(str(s)[0:2]) in Num:
         return True
     else: False
 
