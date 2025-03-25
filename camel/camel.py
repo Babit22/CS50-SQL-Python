@@ -5,3 +5,5 @@ for c in camel_case:
         print("_",c.lower(), end="", sep="")
     else:
         print(c, end="")
+
+print()
