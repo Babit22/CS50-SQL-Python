@@ -2,5 +2,7 @@
 
 
 try:
+    xx
+except ValueError:
     
 
