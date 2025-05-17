@@ -1,1 +1,1 @@
-select season, 
+select season, title from 
