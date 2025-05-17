@@ -1,2 +1,3 @@
-select episode_in_season from episodes where season = '1';
+select title from episodes where season = '1';
+
 
