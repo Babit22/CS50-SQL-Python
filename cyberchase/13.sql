@@ -1,1 +1,1 @@
-select season, episode_in_season, title from episodes where season == 1 or 3;
+select season, episode_in_season, title from episodes where title like '%camp%' or title like '%garden%';
