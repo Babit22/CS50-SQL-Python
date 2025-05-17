@@ -1,1 +1,1 @@
-select count
+sum(case when())
