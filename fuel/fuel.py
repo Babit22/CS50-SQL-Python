@@ -5,7 +5,7 @@ while True:
     try:
         Fraction = input("Factor: ")
         num, den = Fraction.split('/')
-        Percentage = (int(num)/ int(den))*100
+        Percentage = round((int(num)/ int(den))*100, 0)
         if int(num) < 0 or int(den) < 0:
             continue
         if Percentage == 100:
@@ -15,7 +15,7 @@ while True:
         if Percentage > 100:
             continue
         else:
-            print(f"{Percentage:.2f}%")
+            print(f"{Percentage:.0f}%")
 
     except ValueError:
         pass
