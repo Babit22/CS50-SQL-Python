@@ -1,8 +1,9 @@
 
 
 
-try:
-    x = int(input("Factor: "))
+
+x = int(input("Factor: "))*100
+print(x)
 
 
 
