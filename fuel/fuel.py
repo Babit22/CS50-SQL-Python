@@ -2,7 +2,7 @@
 
 
 
-x = int(input("Factor: "))*100
+x = float(input("Factor: "))*100
 print(x)
 
 
