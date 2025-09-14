@@ -12,7 +12,8 @@ while True:
         pass
     except ZeroDivisionError:
         pass
-
+    else:
+        break
 
 
 
