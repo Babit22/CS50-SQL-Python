@@ -12,6 +12,8 @@ while True:
             print ("F")
         if Percentage == 0:
             print ("E")
+        if Percentage > 100:
+            continue
         else:
             print(f"{Percentage:.2f}%")
 
