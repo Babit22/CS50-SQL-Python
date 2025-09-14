@@ -1,10 +1,13 @@
 
 
-While true:
-Try:
+while True:
+
+try:
     Fraction = input("Factor: ")
     num, den = Fraction.split('/')
     Percentage = (int(num)/ int(den))*100
+    print(f"{Percentage:.2f}%")
+
 
 
 Except Value Error:
@@ -13,6 +16,6 @@ Except ZeroDivisionError:
     pass
 
 
-print(f"{Percentage:.2f}%")
+
 
 
