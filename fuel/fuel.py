@@ -8,8 +8,10 @@ while True:
         Percentage = (int(num)/ int(den))*100
         if int(num) < 0 or int(den) < 0:
             continue
-        if Percentage = 
-        print(f"{Percentage:.2f}%")
+        if Percentage == 100:
+            print ("F")
+        else:
+            print(f"{Percentage:.2f}%")
 
     except ValueError:
         pass
