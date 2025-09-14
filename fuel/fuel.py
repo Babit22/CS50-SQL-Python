@@ -12,6 +12,8 @@ while True:
         pass
     except ZeroDivisionError:
         pass
+    except num < 0 or den < 0:
+        pass
     else:
         break
 
