@@ -2,8 +2,10 @@
 
 
 
-x = float(input("Factor: "))*100
-print(x)
+Fraction = input("Factor: ")
+num, den = Fraction.split('/')
+Percentage = 
+print(Fraction)
 
 
 
