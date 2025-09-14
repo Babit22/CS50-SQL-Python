@@ -1,6 +1,6 @@
 
 
-
+While true:
 Try:
     Fraction = input("Factor: ")
     num, den = Fraction.split('/')
