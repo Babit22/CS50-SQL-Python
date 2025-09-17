@@ -1,6 +1,6 @@
 
 
-Menu = {
+menu = {
     "Baja Taco": 4.25,
     "Burrito": 7.50,
     "Bowl": 8.50,
@@ -12,5 +12,21 @@ Menu = {
     "Tortilla Salad": 8.00
 }
 
-for item in Menu:
-    print (item[Menu])
+
+cost == 0.00
+
+def main ():
+    while True:
+        try:
+            item = input("Item: ")
+            item = item.title()
+            if item in menu:
+                cost =+ menu[item]
+                print(f"Total:${cost:.2f}")
+        except EOFError:
+            print ()
+            break
+        else:
+            pass
+
+main()
