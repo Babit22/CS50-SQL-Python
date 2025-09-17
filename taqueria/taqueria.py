@@ -1,5 +1,3 @@
-
-
 menu = {
     "Baja Taco": 4.25,
     "Burrito": 7.50,
@@ -24,10 +22,11 @@ def main ():
             if item in menu:
                 cost =+ menu[item]
                 print(f"Total:${cost:.2f}")
+        else:
+            pass
         except EOFError:
             print ()
             break
-        else:
-            pass
+
 
 main()
