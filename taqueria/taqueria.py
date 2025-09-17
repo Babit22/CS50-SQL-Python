@@ -13,9 +13,10 @@ menu = {
 }
 
 
-cost == 0.00
+cost = 0.00
 
 def main ():
+    global cost
     while True:
         try:
             item = input("Item: ")
